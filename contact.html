@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="North Star Bakery, a fictional neighborhood bakery website.">
+<title>Contact and Preorders | North Star Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="index.html"><img src="media/bakery-logo_c.webp" alt="" width="76" height="65"><span class="brand-name">North Star Bakery</span></a>
+<nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html" aria-current="page">Contact and Preorders</a></li></ul></nav>
+</div></header>
+<main id="main"><section class="intro container"><h1>Contact and Preorders</h1><p class="lead">Have a question or planning a special occasion? We are happy to help.</p></section>
+<section class="section"><div class="container info-row contact-layout"><aside class="visit"><h2>Location and hours</h2><p>123 Main Street (sample location)</p><p>Monday–Saturday, 7 a.m.–5 p.m.<br>Closed Sunday.</p></aside>
+<div class="form-panel"><h2>Send a request</h2><p>This practice form does not send real orders. Use sample information when testing.</p>
+<form id="request-form" action="contact.html" method="get">
+<fieldset><legend>Contact information</legend>
+<p class="form-field"><label for="name">Full name (required)</label><input type="text" id="name" name="name" autocomplete="name" required></p>
+<p class="form-field"><label for="email">Email (required)</label><input type="email" id="email" name="email" autocomplete="email" required></p></fieldset>
+<fieldset><legend>Request details</legend><p class="form-field"><label for="request">Request type (required)</label><select id="request" name="request" required><option value="">Choose a request type</option><option value="preorder">Preorder</option><option value="question">General question</option></select></p>
+<p class="form-field"><label for="pickup">Pickup date (for preorders)</label><input type="date" id="pickup" name="pickup"></p>
+<p class="form-field"><label for="details">Item details or question (required)</label><textarea id="details" name="details" rows="4" required></textarea></p>
+<p class="form-field"><label for="allergies">Allergy notes (optional)</label><textarea id="allergies" name="allergies" rows="3"></textarea></p></fieldset>
+<button type="submit" class="button">Submit request</button><p class="status" id="form-status" role="status" aria-live="polite"></p>
+</form></div></div></section>
+<script>
+document.querySelector('#request-form').addEventListener('submit', function(event) {
+  event.preventDefault();
+  document.querySelector('#form-status').textContent = 'Sample request completed. No information has been sent or saved.';
+});
+</script></main>
+<footer class="site-footer"><div class="container footer-inner"><div><p class="footer-title">North Star Bakery</p><p>Neighborhood bakery</p></div><p>Fictional business · <a href="contact.html">Contact and preorders</a></p></div></footer>
+</body>
+</html>
